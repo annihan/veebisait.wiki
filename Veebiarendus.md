@@ -40,7 +40,7 @@ Saidi kujundus töötab hästi mobiilsel seadmel.
 Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
 - Lisasin plugina UpdraftPlus - Backup/Restore ja selle alt läksin Settings -> UltraftPlus Backup/Restore -> Settings -> Google Drive ja ühendasin ära oma kontoga.
 
-Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
+Saidil on genereeritud sobivad favicon’id.
 - Telefoni laadisin app'i Logo Maker ja seal tegin logo ja lisasin kodulehele.
 
 Saidil on üles ühe lehe või selle osa ulatuses A-B testimine.
