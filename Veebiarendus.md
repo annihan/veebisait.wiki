@@ -61,3 +61,4 @@ Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) post
 ![Instagrami voog](https://anniliisi.files.wordpress.com/2017/12/mobiil.png)
 
 On olemas Installeerimise juhis, kuidas sellist lehte üles seada ja eraldi tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wiki’i keskkonnas samas repositooriumis.
+- Vaata lisaks [siit](https://github.com/annihan/veebisait/wiki/Installeerimise-juhis)
